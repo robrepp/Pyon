@@ -42,10 +42,8 @@
 
 | Platform | Official build | Browsers | Verification |
 | --- | --- | --- | --- |
-| macOS 13+ · Apple silicon and Intel | 0.3.4 Beta | Chrome and Safari | Developer ID signed and notarized by Apple |
+| macOS 13+ · Apple silicon and Intel | 0.3.4 Beta | Safari, Chrome and Firefox |
 | Windows x64 | 0.3.1 Alpha | Chrome and Edge | Microsoft Artifact Signing with a trusted timestamp |
-
-[Get the signed apps](https://pyon.madewithaida.com/#get) for **US$1.99 per person**. Already purchased? [Use your original purchase email](https://downloads.madewithaida.com/) to request a fresh download link. Each link lasts 24 hours.
 
 **Mac** · Unzip Pyon, move it to Applications, then open it. Click the menu bar bunny and choose **Open System Settings**. Allow Pyon under **Privacy & Security → Accessibility**. If Pyon is missing, click **+** and select the app. Accessibility grants broad control of your Mac, so only authorize builds you trust.
 
